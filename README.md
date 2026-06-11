@@ -24,9 +24,3 @@ npm run dev
 
 Open the Vite URL (usually `http://localhost:5173`) and the backend should be on `http://localhost:3000`.
 
-Notes
-- SportsDB: the backend loads a broad live catalog of domestic and international soccer leagues from SportsDB and has no CSV fallback.
-- OpenAI: the backend endpoint `/insights` uses the server-side `OPENAI_API_KEY` only for commentary. The server sends computed stats to the model and asks for concise analyst bullets.
-- Navbar logo: place your uploaded asset at `frontend/public/navbar-logo.png` and the header will use it automatically.
-- Security: never place your API keys in frontend code. Keep them in `backend/.env`.
-
